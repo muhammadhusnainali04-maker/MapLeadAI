@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     # Data providers
     google_places_api_key: str | None = None
     outscraper_api_key: str | None = None
-
+    serpapi_api_key: str | None = None
     # AI
     groq_api_key: str | None = None
     groq_model: str = "llama-3.3-70b-versatile"
